@@ -14,6 +14,7 @@ app.post('/tasks', (req, res) => {
   res.status(201).json(task);
 });
 
+app.get('/', (req, res) => res.send('TaskFlow v2 deployed by GitHub Actions'));
 module.exports = app;
 
 if (require.main === module) {
